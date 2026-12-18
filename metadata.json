@@ -1,0 +1,6 @@
+{
+  "name": "Wiraga Nusantara — Ensiklopedia & Panduan Seni Tari Tradisional Indonesia",
+  "description": "Website edukatif dan interaktif mengenai definisi, sejarah perkembangan, fakta unik, serta panduan praktis menjadi penari tradisional Indonesia yang profesional dan berkarakter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
